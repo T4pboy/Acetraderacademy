@@ -1,12 +1,8 @@
-import VidalyticsPlayer from "./VidalyticsPlayer";
+import WistiaVideo from "./WistiaVideo";
 
-const EMBED_ID = "vidalytics_embed__gqH2vfgV9j1MdMs";
+const MEDIA_ID = "nv1g39ag3e";
 
-/**
- * The main page's VSL. Thin wrapper around VidalyticsPlayer — see that
- * component for why this has to go through a same-origin iframe
- * (public/vsl-embed.html) rather than injecting the vendor script directly.
- */
+/** The main page's VSL, hosted on Wistia. */
 export default function VSLPlayer() {
-  return <VidalyticsPlayer embedId={EMBED_ID} htmlSrc="/vsl-embed.html" posterLabel="Watch Introduction" />;
+  return <WistiaVideo mediaId={MEDIA_ID} />;
 }
